@@ -1,84 +1,84 @@
 {
   "source": "TJ미디어 노래방 TOP100",
   "sourceUrl": "https://www.tjmedia.com/chart/top100",
-  "updatedAt": "2026-11-01T21:24:54.203Z",
+  "updatedAt": "2026-12-02T14:40:25.160Z",
   "categories": {
     "가요": [
       {
         "rank": 1,
         "title": "행복하지 말아요",
-        "artist": "MC THE MAX",
+        "artist": "​MC THE MAX​",
         "tj": "14260",
-        "genre": "발라드",
+        "genre": "",
         "year": null
       },
       {
         "rank": 2,
-        "title": "Drowning",
-        "artist": "WOODZ(조승연)",
+        "title": "​Drowning​",
+        "artist": "WOODZ(조승연)​",
         "tj": "83945",
         "genre": "발라드",
         "year": null
       },
       {
         "rank": 3,
-        "title": "응급실(쾌걸춘향OST)",
-        "artist": "izi",
-        "tj": "14515",
-        "genre": "락/밴드",
+        "title": "꿈꾸던 어른이 되었나요?​",
+        "artist": "머무르​",
+        "tj": "71127",
+        "genre": "",
         "year": null
       },
       {
         "rank": 4,
-        "title": "참 다행이야",
-        "artist": "SPAPA",
-        "tj": "14352",
+        "title": "응급실(쾌걸춘향OST)",
+        "artist": "​izi​",
+        "tj": "14515",
         "genre": "",
         "year": null
       },
       {
         "rank": 5,
-        "title": "좋니",
-        "artist": "윤종신",
-        "tj": "49818",
-        "genre": "발라드",
-        "year": 2017
+        "title": "참 다행이야​",
+        "artist": "SPAPA​",
+        "tj": "14352",
+        "genre": "",
+        "year": null
       },
       {
         "rank": 6,
-        "title": "천상연(웹툰 '선녀외전' X 이창섭(LEE CHANGSUB))",
+        "title": "​좋니",
+        "artist": "​윤종신​",
+        "tj": "49818",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 7,
+        "title": "​천상연(웹툰 '선녀외전' X 이창섭(LEE CHANGSUB))​",
         "artist": "이창섭",
         "tj": "86059",
         "genre": "발라드",
         "year": null
       },
       {
-        "rank": 7,
-        "title": "삭제",
-        "artist": "이승기",
-        "tj": "13588",
-        "genre": "",
-        "year": null
-      },
-      {
         "rank": 8,
-        "title": "가을 타나 봐",
-        "artist": "바이브",
-        "tj": "98524",
+        "title": "삭제​",
+        "artist": "​이승기",
+        "tj": "13588",
         "genre": "",
         "year": null
       },
       {
         "rank": 9,
         "title": "나였으면(황태자의첫사랑OST)",
-        "artist": "나윤권",
+        "artist": "​나윤권",
         "tj": "13584",
         "genre": "",
         "year": null
       },
       {
         "rank": 10,
-        "title": "어디에도",
+        "title": "​어디에도​",
         "artist": "MC THE MAX",
         "tj": "46009",
         "genre": "발라드",
@@ -86,79 +86,79 @@
       },
       {
         "rank": 11,
-        "title": "말리꽃(비천무OST)",
-        "artist": "이승철",
-        "tj": "8941",
-        "genre": "발라드",
+        "title": "퇴사할게여​",
+        "artist": "​소연(SOYEON)(Narr.기안84)​",
+        "tj": "71009",
+        "genre": "",
         "year": null
       },
       {
         "rank": 12,
-        "title": "남자를 몰라",
-        "artist": "버즈",
-        "tj": "15978",
-        "genre": "락/밴드",
+        "title": "​가을 타나 봐​",
+        "artist": "바이브",
+        "tj": "98524",
+        "genre": "",
         "year": null
       },
       {
         "rank": 13,
-        "title": "이미 슬픈 사랑",
-        "artist": "야다",
-        "tj": "8122",
+        "title": "​남자를 몰라",
+        "artist": "​버즈​",
+        "tj": "15978",
         "genre": "",
         "year": null
       },
       {
         "rank": 14,
-        "title": "너의 모든 순간(별에서온그대OST)",
-        "artist": "성시경",
-        "tj": "38028",
-        "genre": "발라드",
+        "title": "​말리꽃(비천무OST)",
+        "artist": "이승철​",
+        "tj": "8941",
+        "genre": "",
         "year": null
       },
       {
         "rank": 15,
-        "title": "입춘",
-        "artist": "한로로",
-        "tj": "85215",
+        "title": "​이미 슬픈 사랑​",
+        "artist": "​야다​",
+        "tj": "8122",
         "genre": "",
         "year": null
       },
       {
         "rank": 16,
-        "title": "좋은 밤 좋은 꿈",
-        "artist": "너드커넥션(Nerd Connection)",
+        "title": "좋은 밤 좋은 꿈​",
+        "artist": "​너드커넥션(Nerd Connection)​",
         "tj": "76409",
-        "genre": "발라드",
+        "genre": "",
         "year": null
       },
       {
         "rank": 17,
-        "title": "애상",
-        "artist": "쿨",
-        "tj": "4509",
-        "genre": "댄스",
-        "year": 1998
+        "title": "​너의 모든 순간(별에서온그대OST)",
+        "artist": "​성시경​",
+        "tj": "38028",
+        "genre": "",
+        "year": null
       },
       {
         "rank": 18,
-        "title": "...사랑했잖아...(2024)",
-        "artist": "고경표",
-        "tj": "44352",
+        "title": "애상",
+        "artist": "​쿨",
+        "tj": "4509",
         "genre": "",
         "year": null
       },
       {
         "rank": 19,
-        "title": "가질 수 없는 너",
-        "artist": "뱅크",
-        "tj": "2730",
+        "title": "​첫눈처럼 너에게 가겠다(도깨비OST)​",
+        "artist": "에일리​",
+        "tj": "48470",
         "genre": "",
         "year": null
       },
       {
         "rank": 20,
-        "title": "사랑의 바보",
+        "title": "사랑의 바보​",
         "artist": "The Nuts",
         "tj": "13721",
         "genre": "",
@@ -166,639 +166,639 @@
       },
       {
         "rank": 21,
-        "title": "첫눈처럼 너에게 가겠다(도깨비OST)",
-        "artist": "에일리",
-        "tj": "48470",
-        "genre": "OST",
+        "title": "...사랑했잖아...(2024)​",
+        "artist": "고경표​",
+        "tj": "44352",
+        "genre": "",
         "year": null
       },
       {
         "rank": 22,
-        "title": "바다의 왕자",
-        "artist": "박명수",
-        "tj": "8990",
+        "title": "​가질 수 없는 너",
+        "artist": "뱅크",
+        "tj": "2730",
         "genre": "",
         "year": null
       },
       {
         "rank": 23,
-        "title": "가을 안부",
-        "artist": "먼데이키즈",
-        "tj": "96636",
-        "genre": "발라드",
-        "year": null
-      },
-      {
-        "rank": 24,
-        "title": "My Love(And)",
-        "artist": "버즈",
-        "tj": "15922",
-        "genre": "락/밴드",
-        "year": null
-      },
-      {
-        "rank": 25,
-        "title": "퇴사할게여",
-        "artist": "소연(SOYEON)(Narr.기안84)",
-        "tj": "71009",
+        "title": "가시​",
+        "artist": "​버즈​",
+        "tj": "14684",
         "genre": "",
         "year": null
       },
       {
-        "rank": 26,
-        "title": "가시",
-        "artist": "버즈",
-        "tj": "14684",
-        "genre": "락/밴드",
+        "rank": 24,
+        "title": "사랑한만큼​",
+        "artist": "Tim​",
+        "tj": "18792",
+        "genre": "",
         "year": null
       },
       {
-        "rank": 27,
-        "title": "그대만 있다면(여름날우리 X 너드커넥션(Nerd Connection))",
-        "artist": "너드커넥션(Nerd Connection)",
-        "tj": "84392",
-        "genre": "발라드",
-        "year": null
-      },
-      {
-        "rank": 28,
-        "title": "꿈속에 너",
-        "artist": "에이치코드(Feat.전상근)",
+        "rank": 25,
+        "title": "꿈속에 너​",
+        "artist": "​에이치코드(Feat.전상근)",
         "tj": "96763",
         "genre": "",
         "year": null
       },
       {
+        "rank": 26,
+        "title": "​거리에서",
+        "artist": "​성시경​",
+        "tj": "16503",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 27,
+        "title": "​사랑합니다​",
+        "artist": "​Tim",
+        "tj": "11271",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 28,
+        "title": "​그대만 있다면(여름날우리 X 너드커넥션(Nerd Connection))",
+        "artist": "​너드커넥션(Nerd Connection)",
+        "tj": "84392",
+        "genre": "",
+        "year": null
+      },
+      {
         "rank": 29,
-        "title": "그대라는 사치",
-        "artist": "한동근",
-        "tj": "47835",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 30,
-        "title": "Pretty Girl",
-        "artist": "RESCENE(리센느)",
-        "tj": "70512",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 31,
-        "title": "소주 한잔",
-        "artist": "임창정",
-        "tj": "11491",
-        "genre": "발라드",
-        "year": null
-      },
-      {
-        "rank": 32,
-        "title": "0+0",
-        "artist": "한로로",
-        "tj": "50313",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 33,
-        "title": "죽일 놈(Guilty)",
+        "title": "​죽일 놈(Guilty)​",
         "artist": "다이나믹듀오",
         "tj": "31729",
         "genre": "힙합",
         "year": null
       },
       {
+        "rank": 30,
+        "title": "​가을 안부​",
+        "artist": "​먼데이키즈",
+        "tj": "96636",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 31,
+        "title": "​My Love(And)​",
+        "artist": "​버즈​",
+        "tj": "15922",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 32,
+        "title": "​소주 한잔",
+        "artist": "임창정​",
+        "tj": "11491",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 33,
+        "title": "​입춘",
+        "artist": "한로로",
+        "tj": "85215",
+        "genre": "",
+        "year": null
+      },
+      {
         "rank": 34,
-        "title": "사랑합니다",
-        "artist": "Tim",
-        "tj": "11271",
+        "title": "​오르막길",
+        "artist": "윤종신​",
+        "tj": "81601",
         "genre": "",
         "year": null
       },
       {
         "rank": 35,
-        "title": "심(心)",
-        "artist": "DK(디셈버)",
-        "tj": "83138",
+        "title": "오래된 노래​",
+        "artist": "​스탠딩에그​",
+        "tj": "35819",
         "genre": "",
         "year": null
       },
       {
         "rank": 36,
-        "title": "오래된 노래",
-        "artist": "스탠딩에그",
-        "tj": "35819",
-        "genre": "포크/인디",
+        "title": "심(心)",
+        "artist": "DK(디셈버)​",
+        "tj": "83138",
+        "genre": "",
         "year": null
       },
       {
         "rank": 37,
-        "title": "내 머리가 나빠서(드라마'꽃보다남자'OST)",
-        "artist": "SS501",
-        "tj": "30639",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 38,
-        "title": "오르막길",
-        "artist": "윤종신",
-        "tj": "81601",
-        "genre": "발라드",
-        "year": null
-      },
-      {
-        "rank": 39,
-        "title": "사랑하게 될 거야",
-        "artist": "한로로",
-        "tj": "43883",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 40,
-        "title": "다시 사랑한다면(니글니글버터플라이)",
-        "artist": "김필",
-        "tj": "46108",
-        "genre": "발라드",
-        "year": null
-      },
-      {
-        "rank": 41,
-        "title": "아로하(슬기로운의사생활OST)",
-        "artist": "조정석",
-        "tj": "89245",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 42,
-        "title": "포장마차",
-        "artist": "황인욱",
-        "tj": "91507",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 43,
-        "title": "어제보다 슬픈 오늘",
-        "artist": "우디",
-        "tj": "49057",
-        "genre": "발라드",
-        "year": null
-      },
-      {
-        "rank": 44,
-        "title": "All For You(응답하라1997 OST)",
-        "artist": "서인국,정은지",
-        "tj": "35774",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 45,
-        "title": "당신을 위하여",
-        "artist": "더 크로스",
-        "tj": "11954",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 46,
-        "title": "거리에서",
-        "artist": "성시경",
-        "tj": "16503",
-        "genre": "발라드",
-        "year": null
-      },
-      {
-        "rank": 47,
-        "title": "서울의 달",
-        "artist": "김건모",
-        "tj": "14980",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 48,
-        "title": "만찬가",
-        "artist": "태연",
-        "tj": "70427",
-        "genre": "댄스",
-        "year": null
-      },
-      {
-        "rank": 49,
-        "title": "헤어지자 말해요",
-        "artist": "박재정",
-        "tj": "83490",
-        "genre": "발라드",
-        "year": 2023
-      },
-      {
-        "rank": 50,
-        "title": "비행기",
-        "artist": "거북이",
-        "tj": "16223",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 51,
-        "title": "붉은 노을",
-        "artist": "빅뱅",
-        "tj": "30399",
-        "genre": "댄스",
-        "year": null
-      },
-      {
-        "rank": 52,
-        "title": "너였다면(또오해영OST)",
-        "artist": "정승환",
-        "tj": "46490",
-        "genre": "발라드",
-        "year": null
-      },
-      {
-        "rank": 53,
-        "title": "그런일은",
-        "artist": "박화요비",
-        "tj": "9318",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 54,
-        "title": "여전히 아름다운지",
-        "artist": "토이",
-        "tj": "4975",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 55,
-        "title": "사랑한만큼",
-        "artist": "Tim",
-        "tj": "18792",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 56,
-        "title": "기다리다",
-        "artist": "윤하",
-        "tj": "16677",
-        "genre": "락/밴드",
-        "year": null
-      },
-      {
-        "rank": 57,
-        "title": "눈사람",
+        "title": "​눈사람​",
         "artist": "정승환",
         "tj": "97309",
         "genre": "발라드",
         "year": null
       },
       {
+        "rank": 38,
+        "title": "다시 사랑한다면(니글니글버터플라이)​",
+        "artist": "​김필",
+        "tj": "46108",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 39,
+        "title": "All For You(응답하라1997 OST)​",
+        "artist": "​서인국,정은지​",
+        "tj": "35774",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 40,
+        "title": "나를 사랑했던 사람아",
+        "artist": "허각​",
+        "tj": "35198",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 41,
+        "title": "연애의 조건 (Love Options)​",
+        "artist": "베스티​",
+        "tj": "37632",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 42,
+        "title": "​포장마차​",
+        "artist": "​황인욱​",
+        "tj": "91507",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 43,
+        "title": "​바다의 왕자​",
+        "artist": "박명수​",
+        "tj": "8990",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 44,
+        "title": "​헤어지자 말해요",
+        "artist": "박재정",
+        "tj": "83490",
+        "genre": "발라드",
+        "year": null
+      },
+      {
+        "rank": 45,
+        "title": "아로하(슬기로운의사생활OST)",
+        "artist": "​조정석​",
+        "tj": "89245",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 46,
+        "title": "​그대라는 사치",
+        "artist": "한동근",
+        "tj": "47835",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 47,
+        "title": "​0+0",
+        "artist": "​한로로​",
+        "tj": "50313",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 48,
+        "title": "​눈의 꽃(미안하다사랑한다OST)",
+        "artist": "​박효신​",
+        "tj": "14238",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 49,
+        "title": "​내 사랑 내 곁에",
+        "artist": "​김현식",
+        "tj": "272",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 50,
+        "title": "​그런 사람 또 없습니다",
+        "artist": "이승철​",
+        "tj": "30751",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 51,
+        "title": "​어제보다 슬픈 오늘​",
+        "artist": "​우디​",
+        "tj": "49057",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 52,
+        "title": "Pretty Girl​",
+        "artist": "RESCENE(리센느)​",
+        "tj": "70512",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 53,
+        "title": "내 머리가 나빠서(드라마'꽃보다남자'OST)",
+        "artist": "​SS501",
+        "tj": "30639",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 54,
+        "title": "사랑하게 될 거야",
+        "artist": "한로로​",
+        "tj": "43883",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 55,
+        "title": "서울의 달",
+        "artist": "​김건모​",
+        "tj": "14980",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 56,
+        "title": "여전히 아름다운지",
+        "artist": "​토이​",
+        "tj": "4975",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 57,
+        "title": "​사랑은 왜 해",
+        "artist": "최정철​",
+        "tj": "18736",
+        "genre": "",
+        "year": null
+      },
+      {
         "rank": 58,
-        "title": "체념",
-        "artist": "빅마마",
-        "tj": "11019",
+        "title": "​너였다면(또오해영OST)​",
+        "artist": "정승환​",
+        "tj": "46490",
         "genre": "",
         "year": null
       },
       {
         "rank": 59,
-        "title": "중독된 사랑",
-        "artist": "조장혁",
-        "tj": "8937",
+        "title": "체념",
+        "artist": "​빅마마",
+        "tj": "11019",
         "genre": "",
         "year": null
       },
       {
         "rank": 60,
-        "title": "One Love",
+        "title": "기다리다​",
+        "artist": "윤하​",
+        "tj": "16677",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 61,
+        "title": "I Love You",
+        "artist": "포지션​",
+        "tj": "9308",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 62,
+        "title": "​술 한잔 해요",
+        "artist": "지아​",
+        "tj": "31981",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 63,
+        "title": "​그런일은",
+        "artist": "​박화요비​",
+        "tj": "9318",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 64,
+        "title": "당신을 위하여​",
+        "artist": "​더 크로스​",
+        "tj": "11954",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 65,
+        "title": "붉은 노을",
+        "artist": "​빅뱅",
+        "tj": "30399",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 66,
+        "title": "​잊었니(신들의만찬OST)​",
+        "artist": "​이승철​",
+        "tj": "35017",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 67,
+        "title": "​One Love​",
         "artist": "MC THE MAX",
         "tj": "10594",
         "genre": "발라드",
         "year": null
       },
       {
-        "rank": 61,
-        "title": "술 한잔 해요",
-        "artist": "지아",
-        "tj": "31981",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 62,
-        "title": "나를 사랑했던 사람아",
-        "artist": "허각",
-        "tj": "35198",
-        "genre": "발라드",
-        "year": null
-      },
-      {
-        "rank": 63,
-        "title": "그런 사람 또 없습니다",
-        "artist": "이승철",
-        "tj": "30751",
-        "genre": "발라드",
-        "year": null
-      },
-      {
-        "rank": 64,
-        "title": "REDRED",
-        "artist": "CORTIS(코르티스)",
-        "tj": "52157",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 65,
-        "title": "I Love You",
-        "artist": "포지션",
-        "tj": "9308",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 66,
-        "title": "눈의 꽃(미안하다사랑한다OST)",
-        "artist": "박효신",
-        "tj": "14238",
-        "genre": "발라드",
-        "year": null
-      },
-      {
-        "rank": 67,
-        "title": "지나오다",
-        "artist": "닐로",
-        "tj": "97404",
-        "genre": "발라드",
-        "year": null
-      },
-      {
         "rank": 68,
-        "title": "잊었니(신들의만찬OST)",
-        "artist": "이승철",
-        "tj": "35017",
-        "genre": "발라드",
+        "title": "비행기",
+        "artist": "거북이​",
+        "tj": "16223",
+        "genre": "",
         "year": null
       },
       {
         "rank": 69,
-        "title": "Tears",
-        "artist": "소찬휘",
-        "tj": "62438",
-        "genre": "락/밴드",
+        "title": "지나오다",
+        "artist": "​닐로",
+        "tj": "97404",
+        "genre": "",
         "year": null
       },
       {
         "rank": 70,
-        "title": "떠나가요, 떠나지마요",
-        "artist": "더 크로스",
-        "tj": "14946",
+        "title": "내게 사랑이 뭐냐고 물어본다면",
+        "artist": "​로이킴",
+        "tj": "43329",
         "genre": "",
         "year": null
       },
       {
         "rank": 71,
-        "title": "모르시나요",
-        "artist": "조째즈(Prod.로코베리)",
-        "tj": "44491",
-        "genre": "발라드",
+        "title": "중독된 사랑​",
+        "artist": "조장혁​",
+        "tj": "8937",
+        "genre": "",
         "year": null
       },
       {
         "rank": 72,
-        "title": "까만안경",
-        "artist": "이루(Feat.Daylight)",
-        "tj": "16468",
+        "title": "​만찬가",
+        "artist": "​태연",
+        "tj": "70427",
         "genre": "",
         "year": null
       },
       {
         "rank": 73,
-        "title": "예뻤어",
-        "artist": "데이식스",
-        "tj": "48585",
-        "genre": "락/밴드",
+        "title": "생각을 멈추다 보면​",
+        "artist": "​최유리",
+        "tj": "43798",
+        "genre": "",
         "year": null
       },
       {
         "rank": 74,
-        "title": "내 사랑 내 곁에",
-        "artist": "김현식",
-        "tj": "272",
+        "title": "Tears",
+        "artist": "소찬휘​",
+        "tj": "62438",
         "genre": "",
         "year": null
       },
       {
         "rank": 75,
-        "title": "다시 만난 세계",
-        "artist": "소녀시대",
-        "tj": "18470",
-        "genre": "댄스",
+        "title": "빵빵​",
+        "artist": "​박상철​",
+        "tj": "31829",
+        "genre": "",
         "year": null
       },
       {
         "rank": 76,
-        "title": "형(兄)",
-        "artist": "노라조",
-        "tj": "31943",
+        "title": "​봄이 와도​",
+        "artist": "로이킴​",
+        "tj": "86150",
         "genre": "",
         "year": null
       },
       {
         "rank": 77,
-        "title": "끝사랑",
-        "artist": "김범수",
-        "tj": "34049",
-        "genre": "발라드",
-        "year": null
-      },
-      {
-        "rank": 78,
-        "title": "시든 꽃에 물을 주듯",
-        "artist": "HYNN(박혜원)",
-        "tj": "53802",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 79,
-        "title": "안아줘",
-        "artist": "정준일",
-        "tj": "34687",
-        "genre": "포크/인디",
-        "year": null
-      },
-      {
-        "rank": 80,
-        "title": "사랑참...",
-        "artist": "디셈버",
-        "tj": "31818",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 81,
-        "title": "LOVE ATTACK",
-        "artist": "RESCENE(리센느)",
-        "tj": "43348",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 82,
-        "title": "나는 반딧불",
-        "artist": "황가람",
-        "tj": "43770",
-        "genre": "발라드",
-        "year": 2024
-      },
-      {
-        "rank": 83,
-        "title": "흰수염고래",
-        "artist": "윤도현밴드",
-        "tj": "34683",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 84,
-        "title": "모든 날, 모든 순간 (Every Day, Every Moment)(키스먼저할까요? OST)",
+        "title": "모든 날, 모든 순간 (Every Day, Every Moment)(키스먼저할까요? OST)​",
         "artist": "폴킴",
         "tj": "97511",
         "genre": "발라드",
         "year": null
       },
       {
-        "rank": 85,
-        "title": "봄이 와도",
-        "artist": "로이킴",
-        "tj": "86150",
-        "genre": "발라드",
-        "year": null
-      },
-      {
-        "rank": 86,
-        "title": "나에게로 떠나는 여행",
-        "artist": "버즈",
-        "tj": "14828",
-        "genre": "락/밴드",
-        "year": null
-      },
-      {
-        "rank": 87,
-        "title": "Marry Me",
-        "artist": "마크툽(MAKTUB),구윤회",
-        "tj": "46213",
+        "rank": 78,
+        "title": "​사랑참...",
+        "artist": "​디셈버​",
+        "tj": "31818",
         "genre": "",
         "year": null
       },
       {
-        "rank": 88,
-        "title": "버스 안에서",
-        "artist": "자자",
-        "tj": "3699",
+        "rank": 79,
+        "title": "​다시 만난 세계​",
+        "artist": "소녀시대​",
+        "tj": "18470",
         "genre": "",
         "year": null
       },
       {
-        "rank": 89,
-        "title": "벌써 일년",
-        "artist": "브라운아이즈",
-        "tj": "9551",
-        "genre": "R&B",
-        "year": 2001
-      },
-      {
-        "rank": 90,
-        "title": "숙녀에게",
-        "artist": "변진섭",
-        "tj": "753",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 91,
-        "title": "그날처럼",
-        "artist": "장덕철",
-        "tj": "97017",
-        "genre": "발라드",
-        "year": 2018
-      },
-      {
-        "rank": 92,
-        "title": "희재(국화꽃향기OST)",
-        "artist": "성시경",
-        "tj": "10842",
-        "genre": "발라드",
-        "year": null
-      },
-      {
-        "rank": 93,
-        "title": "Hello",
-        "artist": "허각",
-        "tj": "34409",
-        "genre": "발라드",
-        "year": null
-      },
-      {
-        "rank": 94,
-        "title": "내게 사랑이 뭐냐고 물어본다면",
-        "artist": "로이킴",
-        "tj": "43329",
-        "genre": "발라드",
-        "year": null
-      },
-      {
-        "rank": 95,
-        "title": "너를 위해",
-        "artist": "임재범",
-        "tj": "8890",
-        "genre": "발라드",
-        "year": null
-      },
-      {
-        "rank": 96,
-        "title": "소녀(응답하라1988 OST)",
-        "artist": "오혁",
-        "tj": "45676",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 97,
-        "title": "눈, 코, 입",
-        "artist": "태양",
-        "tj": "38541",
-        "genre": "댄스",
-        "year": null
-      },
-      {
-        "rank": 98,
-        "title": "추억은 만남보다 이별에 남아",
-        "artist": "정동하",
-        "tj": "76385",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 99,
-        "title": "미인",
-        "artist": "이기찬",
+        "rank": 80,
+        "title": "​미인​",
+        "artist": "이기찬​",
         "tj": "17135",
         "genre": "",
         "year": null
       },
       {
+        "rank": 81,
+        "title": "Hello​",
+        "artist": "​허각​",
+        "tj": "34409",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 82,
+        "title": "그날처럼​",
+        "artist": "장덕철​",
+        "tj": "97017",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 83,
+        "title": "​예뻤어",
+        "artist": "데이식스",
+        "tj": "48585",
+        "genre": "락/밴드",
+        "year": null
+      },
+      {
+        "rank": 84,
+        "title": "​숙녀에게",
+        "artist": "​변진섭​",
+        "tj": "753",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 85,
+        "title": "벌써 일년​",
+        "artist": "브라운아이즈",
+        "tj": "9551",
+        "genre": "R&B",
+        "year": null
+      },
+      {
+        "rank": 86,
+        "title": "끝사랑​",
+        "artist": "​김범수​",
+        "tj": "34049",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 87,
+        "title": "​소녀(응답하라1988 OST)",
+        "artist": "오혁​",
+        "tj": "45676",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 88,
+        "title": "​광화문에서 (At Gwanghwamun)​",
+        "artist": "​규현​",
+        "tj": "39337",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 89,
+        "title": "형(兄)",
+        "artist": "노라조​",
+        "tj": "31943",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 90,
+        "title": "​모르시나요",
+        "artist": "조째즈(Prod.로코베리)​",
+        "tj": "44491",
+        "genre": "발라드",
+        "year": null
+      },
+      {
+        "rank": 91,
+        "title": "​안아줘​",
+        "artist": "​정준일​",
+        "tj": "34687",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 92,
+        "title": "취기를 빌려 (취향저격 그녀 X 산들)",
+        "artist": "​산들",
+        "tj": "75384",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 93,
+        "title": "희재(국화꽃향기OST)​",
+        "artist": "성시경​",
+        "tj": "10842",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 94,
+        "title": "너를 위해",
+        "artist": "​임재범​",
+        "tj": "8890",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 95,
+        "title": "​나는 반딧불",
+        "artist": "황가람",
+        "tj": "43770",
+        "genre": "발라드",
+        "year": null
+      },
+      {
+        "rank": 96,
+        "title": "​흰수염고래",
+        "artist": "​윤도현밴드​",
+        "tj": "34683",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 97,
+        "title": "나에게로 떠나는 여행",
+        "artist": "버즈​",
+        "tj": "14828",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 98,
+        "title": "LOVE ATTACK​",
+        "artist": "​RESCENE(리센느)",
+        "tj": "43348",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 99,
+        "title": "NEON​",
+        "artist": "A2O LITE",
+        "tj": "71291",
+        "genre": "",
+        "year": null
+      },
+      {
         "rank": 100,
-        "title": "봄 내음보다 너를",
+        "title": "​봄 내음보다 너를​",
         "artist": "김나영",
         "tj": "76684",
         "genre": "발라드",
@@ -808,15 +808,15 @@
     "팝": [
       {
         "rank": 1,
-        "title": "Let It Go(Frozen(겨울왕국) OST)",
-        "artist": "Idina Menzel",
+        "title": "​Let It Go(Frozen(겨울왕국) OST)​",
+        "artist": "​Idina Menzel​",
         "tj": "22567",
         "genre": "",
         "year": null
       },
       {
         "rank": 2,
-        "title": "Creep",
+        "title": "​Creep",
         "artist": "Radiohead",
         "tj": "7740",
         "genre": "",
@@ -824,79 +824,79 @@
       },
       {
         "rank": 3,
-        "title": "Don't Look Back In Anger",
+        "title": "Rolling In The Deep​",
+        "artist": "​Adele",
+        "tj": "22213",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 4,
+        "title": "Don't Look Back In Anger​",
         "artist": "Oasis",
         "tj": "20456",
         "genre": "",
         "year": null
       },
       {
-        "rank": 4,
-        "title": "Speechless(Aladdin OST)",
-        "artist": "Naomi Scott",
-        "tj": "23363",
+        "rank": 5,
+        "title": "​All I Want For Christmas Is You​",
+        "artist": "​Mariah Carey​",
+        "tj": "20422",
         "genre": "",
         "year": null
       },
       {
-        "rank": 5,
-        "title": "Rolling In The Deep",
-        "artist": "Adele",
-        "tj": "22213",
-        "genre": "팝",
-        "year": 2010
-      },
-      {
         "rank": 6,
-        "title": "I'm Not The Only One",
-        "artist": "Sam Smith",
-        "tj": "22692",
+        "title": "​Snowman",
+        "artist": "​Sia​",
+        "tj": "23268",
         "genre": "",
         "year": null
       },
       {
         "rank": 7,
-        "title": "Love Is An Open Door(Frozen(겨울왕국) OST)",
+        "title": "Speechless(Aladdin OST)",
+        "artist": "Naomi Scott​",
+        "tj": "23363",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 8,
+        "title": "Love Is An Open Door(Frozen(겨울왕국) OST)​",
         "artist": "Kristen Bell,Santino Fontana",
         "tj": "22571",
         "genre": "",
         "year": null
       },
       {
-        "rank": 8,
-        "title": "Love Story",
-        "artist": "Taylor Swift",
-        "tj": "21958",
-        "genre": "팝",
-        "year": null
-      },
-      {
         "rank": 9,
-        "title": "Die With A Smile",
-        "artist": "Lady Gaga,Bruno Mars",
-        "tj": "79696",
-        "genre": "팝",
+        "title": "I'm Not The Only One​",
+        "artist": "Sam Smith​",
+        "tj": "22692",
+        "genre": "",
         "year": null
       },
       {
         "rank": 10,
-        "title": "Rewrite The Stars(The Greatest Showman OST)",
-        "artist": "Zac Efron,Zendaya",
-        "tj": "23165",
+        "title": "Love Story​",
+        "artist": "​Taylor Swift",
+        "tj": "21958",
         "genre": "",
         "year": null
       },
       {
         "rank": 11,
-        "title": "Lost Stars(Begin Again OST)",
-        "artist": "Adam Levine",
-        "tj": "22660",
+        "title": "​Rewrite The Stars(The Greatest Showman OST)​",
+        "artist": "Zac Efron,Zendaya​",
+        "tj": "23165",
         "genre": "",
         "year": null
       },
       {
         "rank": 12,
-        "title": "She's Gone",
+        "title": "​She's Gone",
         "artist": "Steelheart",
         "tj": "7095",
         "genre": "",
@@ -904,255 +904,255 @@
       },
       {
         "rank": 13,
-        "title": "2002",
+        "title": "​Die With A Smile",
+        "artist": "Lady Gaga,Bruno Mars​",
+        "tj": "79696",
+        "genre": "팝",
+        "year": null
+      },
+      {
+        "rank": 14,
+        "title": "​Santa Tell Me",
+        "artist": "​Ariana Grande​",
+        "tj": "22833",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 15,
+        "title": "​2002",
         "artist": "Anne-Marie",
         "tj": "23190",
         "genre": "",
         "year": null
       },
       {
-        "rank": 14,
-        "title": "Dangerously",
-        "artist": "Charlie Puth",
-        "tj": "22993",
-        "genre": "팝",
-        "year": null
-      },
-      {
-        "rank": 15,
-        "title": "Dance Monkey",
-        "artist": "Tones And I",
-        "tj": "23483",
-        "genre": "팝",
-        "year": 2019
-      },
-      {
         "rank": 16,
-        "title": "Baby",
-        "artist": "Justin Bieber",
-        "tj": "22073",
-        "genre": "팝",
+        "title": "Lost Stars(Begin Again OST)",
+        "artist": "​Adam Levine​",
+        "tj": "22660",
+        "genre": "",
         "year": null
       },
       {
         "rank": 17,
-        "title": "When I Was Your Man",
-        "artist": "Bruno Mars",
-        "tj": "22435",
-        "genre": "발라드",
-        "year": 2012
+        "title": "Dance Monkey",
+        "artist": "Tones And I​",
+        "tj": "23483",
+        "genre": "",
+        "year": null
       },
       {
         "rank": 18,
-        "title": "Lemon Tree",
-        "artist": "Fool's Garden",
-        "tj": "7761",
+        "title": "Baby",
+        "artist": "Justin Bieber​",
+        "tj": "22073",
         "genre": "",
         "year": null
       },
       {
         "rank": 19,
-        "title": "Beauty And A Beat",
-        "artist": "Justin Bieber(Feat.Nicki Minaj)",
+        "title": "Beauty And A Beat​",
+        "artist": "Justin Bieber(Feat.Nicki Minaj)​",
         "tj": "22422",
         "genre": "팝",
         "year": null
       },
       {
         "rank": 20,
-        "title": "Until I Found You",
-        "artist": "Stephen Sanchez",
-        "tj": "23924",
+        "title": "​Lemon Tree​",
+        "artist": "​Fool's Garden",
+        "tj": "7761",
         "genre": "",
         "year": null
       },
       {
         "rank": 21,
-        "title": "Someone Like You",
-        "artist": "Adele",
-        "tj": "22204",
-        "genre": "발라드",
-        "year": 2011
+        "title": "​Love Yourself​",
+        "artist": "​Justin Bieber​",
+        "tj": "22852",
+        "genre": "",
+        "year": null
       },
       {
         "rank": 22,
-        "title": "Love Yourself",
-        "artist": "Justin Bieber",
-        "tj": "22852",
-        "genre": "팝",
+        "title": "Dangerously​",
+        "artist": "​Charlie Puth",
+        "tj": "22993",
+        "genre": "",
         "year": null
       },
       {
         "rank": 23,
-        "title": "A Whole New World(Aladdin OST)",
-        "artist": "Mena Massoud,Naomi Scott",
-        "tj": "23443",
+        "title": "When I Was Your Man",
+        "artist": "​Bruno Mars​",
+        "tj": "22435",
         "genre": "",
         "year": null
       },
       {
         "rank": 24,
-        "title": "Cruel Summer",
-        "artist": "Taylor Swift",
-        "tj": "23826",
-        "genre": "팝",
+        "title": "Until I Found You​",
+        "artist": "​Stephen Sanchez​",
+        "tj": "23924",
+        "genre": "",
         "year": null
       },
       {
         "rank": 25,
-        "title": "Snowman",
-        "artist": "Sia",
-        "tj": "23268",
-        "genre": "팝",
+        "title": "​Someone Like You​",
+        "artist": "Adele",
+        "tj": "22204",
+        "genre": "발라드",
         "year": null
       },
       {
         "rank": 26,
-        "title": "Love",
-        "artist": "Keyshia Cole",
-        "tj": "21776",
+        "title": "A Whole New World(Aladdin OST)​",
+        "artist": "​Mena Massoud,Naomi Scott",
+        "tj": "23443",
         "genre": "",
         "year": null
       },
       {
         "rank": 27,
-        "title": "Viva La Vida",
-        "artist": "Coldplay",
-        "tj": "21847",
-        "genre": "락/밴드",
-        "year": 2008
+        "title": "​Cruel Summer​",
+        "artist": "​Taylor Swift",
+        "tj": "23826",
+        "genre": "",
+        "year": null
       },
       {
         "rank": 28,
-        "title": "Bad",
-        "artist": "Christopher",
-        "tj": "23321",
+        "title": "​Viva La Vida​",
+        "artist": "​Coldplay​",
+        "tj": "21847",
         "genre": "",
         "year": null
       },
       {
         "rank": 29,
-        "title": "There's Nothing Holdin' Me Back",
-        "artist": "Shawn Mendes",
+        "title": "There's Nothing Holdin' Me Back​",
+        "artist": "​Shawn Mendes​",
         "tj": "23054",
         "genre": "",
         "year": null
       },
       {
         "rank": 30,
-        "title": "Beggin'",
-        "artist": "Maneskin",
-        "tj": "23765",
+        "title": "Love​",
+        "artist": "Keyshia Cole",
+        "tj": "21776",
         "genre": "",
         "year": null
       },
       {
         "rank": 31,
-        "title": "Payphone",
-        "artist": "Maroon 5(Feat.Wiz Khalifa)",
-        "tj": "22348",
-        "genre": "팝",
+        "title": "​Shape Of You",
+        "artist": "Ed Sheeran​",
+        "tj": "22966",
+        "genre": "",
         "year": null
       },
       {
         "rank": 32,
-        "title": "Shape Of You",
-        "artist": "Ed Sheeran",
-        "tj": "22966",
-        "genre": "댄스",
-        "year": 2017
-      },
-      {
-        "rank": 33,
-        "title": "Believer",
-        "artist": "Imagine Dragons",
+        "title": "​Believer​",
+        "artist": "Imagine Dragons​",
         "tj": "23090",
         "genre": "",
         "year": null
       },
       {
+        "rank": 33,
+        "title": "Bad​",
+        "artist": "Christopher",
+        "tj": "23321",
+        "genre": "",
+        "year": null
+      },
+      {
         "rank": 34,
-        "title": "Last Night On Earth",
-        "artist": "Green Day",
-        "tj": "79233",
+        "title": "Payphone​",
+        "artist": "​Maroon 5(Feat.Wiz Khalifa)",
+        "tj": "22348",
         "genre": "",
         "year": null
       },
       {
         "rank": 35,
-        "title": "Off My Face",
+        "title": "​Bohemian Rhapsody​",
+        "artist": "Queen​",
+        "tj": "7745",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 36,
+        "title": "​Beggin'​",
+        "artist": "Maneskin​",
+        "tj": "23765",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 37,
+        "title": "​Stay",
+        "artist": "​The Kid LAROI,Justin Bieber",
+        "tj": "23762",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 38,
+        "title": "​Last Night On Earth",
+        "artist": "​Green Day​",
+        "tj": "79233",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 39,
+        "title": "​Off My Face​",
         "artist": "Justin Bieber",
         "tj": "23719",
         "genre": "팝",
         "year": null
       },
       {
-        "rank": 36,
-        "title": "Bohemian Rhapsody",
-        "artist": "Queen",
-        "tj": "7745",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 37,
-        "title": "Sugar",
-        "artist": "Maroon 5",
-        "tj": "22720",
-        "genre": "팝",
-        "year": 2015
-      },
-      {
-        "rank": 38,
-        "title": "Stay",
-        "artist": "The Kid LAROI,Justin Bieber",
-        "tj": "23762",
-        "genre": "팝",
-        "year": null
-      },
-      {
-        "rank": 39,
-        "title": "Just The Two Of Us",
-        "artist": "Bill Withers",
-        "tj": "7907",
-        "genre": "",
-        "year": null
-      },
-      {
         "rank": 40,
-        "title": "Painkiller",
-        "artist": "Ruel",
-        "tj": "23455",
+        "title": "​Last Christmas​",
+        "artist": "Wham​",
+        "tj": "7520",
         "genre": "",
         "year": null
       },
       {
         "rank": 41,
-        "title": "This Love",
-        "artist": "Maroon 5",
-        "tj": "21040",
-        "genre": "팝",
-        "year": null
-      },
-      {
-        "rank": 42,
-        "title": "All I Want For Christmas Is You",
-        "artist": "Mariah Carey",
-        "tj": "20422",
+        "title": "Sugar",
+        "artist": "​Maroon 5​",
+        "tj": "22720",
         "genre": "",
         "year": null
       },
       {
-        "rank": 43,
-        "title": "The Phantom Of The Opera",
-        "artist": "Sarah Brightman",
+        "rank": 42,
+        "title": "The Phantom Of The Opera​",
+        "artist": "​Sarah Brightman​",
         "tj": "20294",
         "genre": "",
         "year": null
       },
       {
+        "rank": 43,
+        "title": "​Just The Two Of Us",
+        "artist": "​Bill Withers",
+        "tj": "7907",
+        "genre": "",
+        "year": null
+      },
+      {
         "rank": 44,
-        "title": "Fly Me To The Moon",
+        "title": "​Fly Me To The Moon",
         "artist": "Frank Sinatra",
         "tj": "21420",
         "genre": "",
@@ -1160,15 +1160,15 @@
       },
       {
         "rank": 45,
-        "title": "Sunflower(Spider-Man: Into the Spider-Verse OST)",
-        "artist": "Post Malone,Swae Lee",
-        "tj": "23293",
+        "title": "This Love",
+        "artist": "​Maroon 5​",
+        "tj": "21040",
         "genre": "",
         "year": null
       },
       {
         "rank": 46,
-        "title": "If I Ain't Got You",
+        "title": "​If I Ain't Got You",
         "artist": "Alicia Keys",
         "tj": "21045",
         "genre": "",
@@ -1176,135 +1176,135 @@
       },
       {
         "rank": 47,
-        "title": "Call Me Maybe",
-        "artist": "Carly Rae Jepsen",
-        "tj": "22368",
+        "title": "Painkiller",
+        "artist": "​Ruel​",
+        "tj": "23455",
         "genre": "",
         "year": null
       },
       {
         "rank": 48,
-        "title": "Perfect",
-        "artist": "Ed Sheeran",
-        "tj": "23075",
-        "genre": "발라드",
-        "year": 2017
+        "title": "​Call Me Maybe",
+        "artist": "​Carly Rae Jepsen​",
+        "tj": "22368",
+        "genre": "",
+        "year": null
       },
       {
         "rank": 49,
-        "title": "Billie Jean",
-        "artist": "Michael Jackson",
-        "tj": "7013",
+        "title": "​Perfect​",
+        "artist": "Ed Sheeran​",
+        "tj": "23075",
         "genre": "",
         "year": null
       },
       {
         "rank": 50,
-        "title": "A Thousand Years(Twilight Saga : Breaking Dawn Part 1 OST)",
-        "artist": "Christina Perri",
-        "tj": "22429",
+        "title": "One Call Away",
+        "artist": "​Charlie Puth",
+        "tj": "22854",
         "genre": "",
         "year": null
       },
       {
         "rank": 51,
-        "title": "One Call Away",
-        "artist": "Charlie Puth",
-        "tj": "22854",
-        "genre": "팝",
-        "year": null
-      },
-      {
-        "rank": 52,
-        "title": "Chandelier",
-        "artist": "Sia",
-        "tj": "22678",
-        "genre": "팝",
-        "year": null
-      },
-      {
-        "rank": 53,
-        "title": "Always Remember Us This Way(A Star Is Born OST)",
+        "title": "Always Remember Us This Way(A Star Is Born OST)​",
         "artist": "Lady Gaga",
         "tj": "23276",
         "genre": "팝",
         "year": null
       },
       {
-        "rank": 54,
-        "title": "What Makes You Beautiful",
-        "artist": "One Direction",
-        "tj": "22336",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 55,
-        "title": "My Heart Will Go On",
-        "artist": "Celine Dion",
-        "tj": "7736",
-        "genre": "발라드",
-        "year": 1997
-      },
-      {
-        "rank": 56,
-        "title": "Wonderwall",
-        "artist": "Oasis",
-        "tj": "7963",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 57,
-        "title": "Into the Unknown(Frozen2(겨울왕국2) OST)",
-        "artist": "Idina Menzel,Aurora",
-        "tj": "23459",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 58,
-        "title": "Beautiful Things",
-        "artist": "Benson Boone",
-        "tj": "79463",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 59,
-        "title": "Teeth",
-        "artist": "5 Seconds Of Summer",
-        "tj": "23439",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 60,
-        "title": "I Really Want to Stay at Your House(Cyberpunk OST)",
+        "rank": 52,
+        "title": "​I Really Want to Stay at Your House(Cyberpunk OST)",
         "artist": "Rosa Walton,Hallie Coggins",
         "tj": "79185",
         "genre": "",
         "year": null
       },
       {
-        "rank": 61,
-        "title": "Santa Tell Me",
-        "artist": "Ariana Grande",
-        "tj": "22833",
-        "genre": "팝",
+        "rank": 53,
+        "title": "Chandelier​",
+        "artist": "​Sia",
+        "tj": "22678",
+        "genre": "",
         "year": null
       },
       {
-        "rank": 62,
-        "title": "Reality",
-        "artist": "Richard Sanderson",
+        "rank": 54,
+        "title": "Into the Unknown(Frozen2(겨울왕국2) OST)​",
+        "artist": "​Idina Menzel,Aurora​",
+        "tj": "23459",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 55,
+        "title": "​A Thousand Years(Twilight Saga : Breaking Dawn Part 1 OST)​",
+        "artist": "Christina Perri",
+        "tj": "22429",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 56,
+        "title": "Billie Jean",
+        "artist": "Michael Jackson​",
+        "tj": "7013",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 57,
+        "title": "My Heart Will Go On​",
+        "artist": "Celine Dion",
+        "tj": "7736",
+        "genre": "발라드",
+        "year": null
+      },
+      {
+        "rank": 58,
+        "title": "​What Makes You Beautiful",
+        "artist": "One Direction​",
+        "tj": "22336",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 59,
+        "title": "Teeth",
+        "artist": "​5 Seconds Of Summer",
+        "tj": "23439",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 60,
+        "title": "Beautiful Things",
+        "artist": "Benson Boone​",
+        "tj": "79463",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 61,
+        "title": "​Reality",
+        "artist": "​Richard Sanderson​",
         "tj": "7548",
         "genre": "",
         "year": null
       },
       {
+        "rank": 62,
+        "title": "​Counting Stars",
+        "artist": "OneRepublic",
+        "tj": "22725",
+        "genre": "팝",
+        "year": null
+      },
+      {
         "rank": 63,
-        "title": "Someone You Loved",
+        "title": "​Someone You Loved​",
         "artist": "Lewis Capaldi",
         "tj": "23434",
         "genre": "",
@@ -1312,23 +1312,23 @@
       },
       {
         "rank": 64,
-        "title": "This Is Me(The Greatest Showman OST)",
-        "artist": "Various Artists",
-        "tj": "23113",
+        "title": "Wonderwall​",
+        "artist": "​Oasis",
+        "tj": "7963",
         "genre": "",
         "year": null
       },
       {
         "rank": 65,
-        "title": "Englishman In New York",
-        "artist": "Sting",
+        "title": "​Englishman In New York​",
+        "artist": "​Sting",
         "tj": "7386",
-        "genre": "팝",
+        "genre": "",
         "year": null
       },
       {
         "rank": 66,
-        "title": "Despacito",
+        "title": "Despacito​",
         "artist": "Luis Fonsi(Feat.Daddy Yankee)",
         "tj": "23396",
         "genre": "",
@@ -1336,135 +1336,135 @@
       },
       {
         "rank": 67,
-        "title": "Counting Stars",
-        "artist": "OneRepublic",
-        "tj": "22725",
-        "genre": "팝",
-        "year": 2013
+        "title": "Welcome To The Black Parade",
+        "artist": "My Chemical Romance​",
+        "tj": "21533",
+        "genre": "",
+        "year": null
       },
       {
         "rank": 68,
-        "title": "I'm Yours",
+        "title": "Sunflower(Spider-Man: Into the Spider-Verse OST)​",
+        "artist": "​Post Malone,Swae Lee",
+        "tj": "23293",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 69,
+        "title": "​I'm Yours",
         "artist": "Jason Mraz",
         "tj": "21945",
         "genre": "",
         "year": null
       },
       {
-        "rank": 69,
-        "title": "Zombie",
-        "artist": "The Cranberries",
+        "rank": 70,
+        "title": "​Zombie​",
+        "artist": "The Cranberries​",
         "tj": "7895",
         "genre": "",
         "year": null
       },
       {
-        "rank": 70,
-        "title": "All Of Me",
-        "artist": "John Legend",
+        "rank": 71,
+        "title": "This Is Me(The Greatest Showman OST)​",
+        "artist": "​Various Artists",
+        "tj": "23113",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 72,
+        "title": "All Of Me​",
+        "artist": "John Legend​",
         "tj": "22512",
         "genre": "",
         "year": null
       },
       {
-        "rank": 71,
-        "title": "When We Were Young",
-        "artist": "Adele",
-        "tj": "22855",
-        "genre": "발라드",
-        "year": null
-      },
-      {
-        "rank": 72,
-        "title": "Too Good To Say Goodbye",
-        "artist": "Bruno Mars",
-        "tj": "23035",
-        "genre": "팝",
-        "year": null
-      },
-      {
         "rank": 73,
-        "title": "How Far I'll Go(Moana OST)",
-        "artist": "Alessia Cara",
-        "tj": "22965",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 74,
-        "title": "My Love",
-        "artist": "Westlife",
+        "title": "​My Love​",
+        "artist": "​Westlife",
         "tj": "7686",
         "genre": "",
         "year": null
       },
       {
+        "rank": 74,
+        "title": "When We Were Young",
+        "artist": "​Adele​",
+        "tj": "22855",
+        "genre": "",
+        "year": null
+      },
+      {
         "rank": 75,
-        "title": "Love On Top",
-        "artist": "Beyonce",
-        "tj": "22340",
+        "title": "My Way​",
+        "artist": "​Frank Sinatra​",
+        "tj": "7004",
         "genre": "",
         "year": null
       },
       {
         "rank": 76,
-        "title": "Dancing Queen",
+        "title": "​SAIKAI(림버스컴퍼니OST)",
+        "artist": "​Mili​",
+        "tj": "74133",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 77,
+        "title": "​Piano Man",
+        "artist": "Billy Joel",
+        "tj": "20010",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 78,
+        "title": "Dancing Queen​",
         "artist": "ABBA",
         "tj": "7166",
         "genre": "",
         "year": null
       },
       {
-        "rank": 77,
-        "title": "Circles",
-        "artist": "Post Malone",
-        "tj": "23415",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 78,
-        "title": "Welcome To The Black Parade",
-        "artist": "My Chemical Romance",
-        "tj": "21533",
-        "genre": "",
-        "year": null
-      },
-      {
         "rank": 79,
-        "title": "My Way",
-        "artist": "Frank Sinatra",
-        "tj": "7004",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 80,
-        "title": "See You Again(폴워커추모엔딩곡)",
+        "title": "See You Again(폴워커추모엔딩곡)​",
         "artist": "Wiz Khalifa,Charlie Puth",
         "tj": "22766",
         "genre": "힙합",
         "year": null
       },
       {
+        "rank": 80,
+        "title": "Blinding Lights​",
+        "artist": "The Weeknd",
+        "tj": "23501",
+        "genre": "",
+        "year": null
+      },
+      {
         "rank": 81,
-        "title": "GHOST TOWN",
-        "artist": "Benson Boone",
-        "tj": "23838",
+        "title": "​How Far I'll Go(Moana OST)",
+        "artist": "Alessia Cara",
+        "tj": "22965",
         "genre": "",
         "year": null
       },
       {
         "rank": 82,
-        "title": "Sunday Morning",
-        "artist": "Maroon 5",
-        "tj": "21232",
-        "genre": "팝",
+        "title": "Die For You(Explicit Ver.)​",
+        "artist": "​The Weeknd​",
+        "tj": "23999",
+        "genre": "",
         "year": null
       },
       {
         "rank": 83,
-        "title": "From The Start",
+        "title": "​From The Start",
         "artist": "Laufey",
         "tj": "73620",
         "genre": "",
@@ -1472,137 +1472,137 @@
       },
       {
         "rank": 84,
-        "title": "Piano Man",
-        "artist": "Billy Joel",
-        "tj": "20010",
+        "title": "​Circles",
+        "artist": "Post Malone",
+        "tj": "23415",
         "genre": "",
         "year": null
       },
       {
         "rank": 85,
-        "title": "Shallow(A Star Is Born OST)",
-        "artist": "Lady Gaga,Bradley Cooper",
-        "tj": "23263",
-        "genre": "팝",
+        "title": "​Love On Top​",
+        "artist": "Beyonce​",
+        "tj": "22340",
+        "genre": "",
         "year": null
       },
       {
         "rank": 86,
-        "title": "Marry You",
-        "artist": "Bruno Mars",
-        "tj": "22329",
-        "genre": "팝",
+        "title": "​Sunday Morning​",
+        "artist": "​Maroon 5​",
+        "tj": "21232",
+        "genre": "",
         "year": null
       },
       {
         "rank": 87,
-        "title": "Blinding Lights",
-        "artist": "The Weeknd",
-        "tj": "23501",
+        "title": "Shallow(A Star Is Born OST)​",
+        "artist": "​Lady Gaga,Bradley Cooper",
+        "tj": "23263",
         "genre": "",
         "year": null
       },
       {
         "rank": 88,
-        "title": "Falling Slowly(Once OST)",
-        "artist": "Glen Hansard & Marketa Irglova",
-        "tj": "21751",
+        "title": "​GHOST TOWN",
+        "artist": "​Benson Boone​",
+        "tj": "23838",
         "genre": "",
         "year": null
       },
       {
         "rank": 89,
-        "title": "Sign Of The Times",
-        "artist": "Harry Styles",
-        "tj": "23044",
+        "title": "Too Good To Say Goodbye",
+        "artist": "​Bruno Mars​",
+        "tj": "23035",
         "genre": "",
         "year": null
       },
       {
         "rank": 90,
-        "title": "High Hopes",
-        "artist": "Panic! At The Disco",
-        "tj": "23388",
+        "title": "​Hello",
+        "artist": "Adele​",
+        "tj": "22816",
         "genre": "",
         "year": null
       },
       {
         "rank": 91,
-        "title": "Risk It All",
-        "artist": "Bruno Mars",
-        "tj": "73991",
-        "genre": "팝",
+        "title": "STAR WALKIN'(League of Legends Worlds Anthem)​",
+        "artist": "Lil Nas X",
+        "tj": "79076",
+        "genre": "",
         "year": null
       },
       {
         "rank": 92,
         "title": "Lay Me Down",
-        "artist": "Sam Smith(Feat.John Legend)",
+        "artist": "​Sam Smith(Feat.John Legend)",
         "tj": "22749",
         "genre": "",
         "year": null
       },
       {
         "rank": 93,
-        "title": "Hello",
-        "artist": "Adele",
-        "tj": "22816",
-        "genre": "발라드",
-        "year": 2015
+        "title": "Risk It All​",
+        "artist": "Bruno Mars",
+        "tj": "73991",
+        "genre": "팝",
+        "year": null
       },
       {
         "rank": 94,
-        "title": "Can't Take My Eyes Off You",
-        "artist": "Morten Harket",
-        "tj": "7737",
+        "title": "​Sign Of The Times​",
+        "artist": "Harry Styles",
+        "tj": "23044",
         "genre": "",
         "year": null
       },
       {
         "rank": 95,
-        "title": "SAIKAI(림버스컴퍼니OST)",
-        "artist": "Mili",
-        "tj": "74133",
+        "title": "​Enemy(from the series Arcane League of Legends)",
+        "artist": "Imagine Dragons,J.I.D,League of Legends​",
+        "tj": "23821",
         "genre": "",
         "year": null
       },
       {
         "rank": 96,
-        "title": "Never Enough(The Greatest Showman OST)",
-        "artist": "Loren Allred",
-        "tj": "23161",
+        "title": "​Falling Slowly(Once OST)",
+        "artist": "Glen Hansard & Marketa Irglova​",
+        "tj": "21751",
         "genre": "",
         "year": null
       },
       {
         "rank": 97,
-        "title": "Halo",
-        "artist": "Beyonce",
-        "tj": "20899",
+        "title": "Marry You",
+        "artist": "​Bruno Mars",
+        "tj": "22329",
         "genre": "",
         "year": null
       },
       {
         "rank": 98,
-        "title": "I See the Light(Tangled(라푼젤) OST)",
-        "artist": "Mandy Moore,Zachary Levi",
-        "tj": "23891",
+        "title": "Legends Never Die(League of Legends)​",
+        "artist": "​Against The Current",
+        "tj": "23233",
         "genre": "",
         "year": null
       },
       {
         "rank": 99,
-        "title": "Here With Me",
-        "artist": "d4vd",
-        "tj": "79207",
+        "title": "​Never Enough(The Greatest Showman OST)",
+        "artist": "Loren Allred​",
+        "tj": "23161",
         "genre": "",
         "year": null
       },
       {
         "rank": 100,
-        "title": "Die For You(Explicit Ver.)",
-        "artist": "The Weeknd",
-        "tj": "23999",
+        "title": "​Halo​",
+        "artist": "Beyonce",
+        "tj": "20899",
         "genre": "",
         "year": null
       }
@@ -1610,87 +1610,87 @@
     "J-POP": [
       {
         "rank": 1,
-        "title": "晩餐歌",
-        "artist": "tuki.",
+        "title": "​晩餐歌",
+        "artist": "​tuki.​",
         "tj": "52788",
-        "genre": "발라드",
+        "genre": "",
         "year": null
       },
       {
         "rank": 2,
-        "title": "Pretender",
-        "artist": "Official髭男dism",
+        "title": "​Pretender",
+        "artist": "​Official髭男dism​",
         "tj": "68058",
-        "genre": "발라드",
-        "year": 2019
+        "genre": "",
+        "year": null
       },
       {
         "rank": 3,
         "title": "怪獣の花唄",
-        "artist": "Vaundy",
+        "artist": "Vaundy​",
         "tj": "52988",
         "genre": "",
         "year": null
       },
       {
         "rank": 4,
-        "title": "ベテルギウス(ドラマ'SUPER RICH' OST)",
-        "artist": "優里",
+        "title": "​ベテルギウス(ドラマ'SUPER RICH' OST)",
+        "artist": "​優里​",
         "tj": "68553",
-        "genre": "발라드",
+        "genre": "",
         "year": null
       },
       {
         "rank": 5,
-        "title": "ヒロイン",
-        "artist": "back number",
+        "title": "ヒロイン​",
+        "artist": "back number​",
         "tj": "27762",
         "genre": "",
         "year": null
       },
       {
         "rank": 6,
-        "title": "残酷な天使のテーゼ(新世紀エヴァンゲリオン OP)",
-        "artist": "高橋洋子",
-        "tj": "25246",
+        "title": "​Lemon(ドラマ'アンナチュラル' OST)​",
+        "artist": "​米津玄師​",
+        "tj": "28822",
         "genre": "",
         "year": null
       },
       {
         "rank": 7,
-        "title": "Lemon(ドラマ'アンナチュラル' OST)",
-        "artist": "米津玄師",
-        "tj": "28822",
-        "genre": "발라드",
+        "title": "​サムライハート (Some Like it Hot)(銀魂 ED)",
+        "artist": "​SPYAIR",
+        "tj": "27527",
+        "genre": "",
         "year": null
       },
       {
         "rank": 8,
-        "title": "サムライハート (Some Like it Hot)(銀魂 ED)",
-        "artist": "SPYAIR",
-        "tj": "27527",
+        "title": "​残酷な天使のテーゼ(新世紀エヴァンゲリオン OP)",
+        "artist": "高橋洋子​",
+        "tj": "25246",
         "genre": "",
         "year": null
       },
       {
         "rank": 9,
         "title": "IRIS OUT('劇場版 チェンソーマン レゼ篇' OST)",
-        "artist": "米津玄師",
+        "artist": "​米津玄師",
         "tj": "52959",
-        "genre": "발라드",
+        "genre": "",
         "year": null
       },
       {
         "rank": 10,
-        "title": "JANE DOE('劇場版 チェンソーマン レゼ篇' OST)",
-        "artist": "米津玄師 & 宇多田ヒカル",
+        "title": "​JANE DOE('劇場版 チェンソーマン レゼ篇' OST)​",
+        "artist": "​米津玄師 & 宇多田ヒカル​",
         "tj": "52972",
-        "genre": "발라드",
+        "genre": "",
         "year": null
       },
       {
         "rank": 11,
-        "title": "Walking with you",
+        "title": "​Walking with you​",
         "artist": "Novelbright",
         "tj": "68419",
         "genre": "",
@@ -1698,713 +1698,713 @@
       },
       {
         "rank": 12,
-        "title": "水平線",
-        "artist": "back number",
-        "tj": "68446",
+        "title": "​パジャマパーティーズのうた(アニメ 'ちいかわ' OST)",
+        "artist": "パジャマパーティーズ みどり(CV.諸星すみれ),ぴんく(CV.長縄まりあ),しろ(CV.篠原侑),むらさき(CV.内山茉莉)​",
+        "tj": "68986",
         "genre": "",
         "year": null
       },
       {
         "rank": 13,
-        "title": "ドライフラワー",
-        "artist": "優里",
-        "tj": "68333",
-        "genre": "발라드",
+        "title": "​水平線",
+        "artist": "back number​",
+        "tj": "68446",
+        "genre": "",
         "year": null
       },
       {
         "rank": 14,
-        "title": "Bunny Girl",
-        "artist": "AKASAKI",
-        "tj": "52693",
+        "title": "ドライフラワー",
+        "artist": "優里​",
+        "tj": "68333",
         "genre": "",
         "year": null
       },
       {
         "rank": 15,
-        "title": "逆光(映画 'ONE PIECE FILM RED' OST)",
-        "artist": "Ado",
+        "title": "​逆光(映画 'ONE PIECE FILM RED' OST)",
+        "artist": "​Ado​",
         "tj": "68868",
         "genre": "",
         "year": null
       },
       {
         "rank": 16,
-        "title": "踊り子",
-        "artist": "Vaundy",
+        "title": "​踊り子",
+        "artist": "​Vaundy",
         "tj": "68807",
         "genre": "",
         "year": null
       },
       {
         "rank": 17,
-        "title": "パジャマパーティーズのうた(アニメ 'ちいかわ' OST)",
-        "artist": "パジャマパーティーズ みどり(CV.諸星すみれ),ぴんく(CV.長縄まりあ),しろ(CV.篠原侑),むらさき(CV.内山茉莉)",
-        "tj": "68986",
+        "title": "​KICK BACK( 'チェンソーマン' OP)​",
+        "artist": "​米津玄師​",
+        "tj": "68677",
         "genre": "",
         "year": null
       },
       {
         "rank": 18,
-        "title": "KICK BACK( 'チェンソーマン' OP)",
-        "artist": "米津玄師",
-        "tj": "68677",
-        "genre": "발라드",
-        "year": null
-      },
-      {
-        "rank": 19,
-        "title": "ルカルカ★ ナイトフィーバー",
-        "artist": "samfree(Feat.巡音ルカ)",
-        "tj": "27031",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 20,
-        "title": "レオ",
-        "artist": "優里",
-        "tj": "52773",
-        "genre": "발라드",
-        "year": null
-      },
-      {
-        "rank": 21,
-        "title": "W / X / Y",
-        "artist": "Tani Yuuki",
-        "tj": "52444",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 22,
-        "title": "シルエット(NARUTO-ナルト- 16th OP)",
-        "artist": "KANA-BOON",
-        "tj": "28214",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 23,
-        "title": "青と夏(映画'青夏 きみに恋した30日' OST)",
-        "artist": "Mrs. Green Apple",
-        "tj": "68127",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 24,
-        "title": "Henceforth",
-        "artist": "Orangestar(Feat.IA)",
-        "tj": "52679",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 25,
-        "title": "しわあわせ",
-        "artist": "Vaundy",
-        "tj": "52412",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 26,
-        "title": "モニタリング",
-        "artist": "DECO*27(Feat.初音ミク)",
-        "tj": "52468",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 27,
-        "title": "高嶺の花子さん",
-        "artist": "back number",
-        "tj": "27805",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 28,
-        "title": "神っぽいな",
-        "artist": "ピノキオピー(Feat.初音ミク)",
-        "tj": "52678",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 29,
-        "title": "アスノヨゾラ哨戒班",
-        "artist": "Orangestar(Feat.IA)",
-        "tj": "27984",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 30,
-        "title": "PPPP",
-        "artist": "TAK(Feat.初音ミク,重音テト)",
-        "tj": "52516",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 31,
-        "title": "ライラック(アニメ '忘却バッテリー' OST)",
-        "artist": "Mrs. GREEN APPLE",
-        "tj": "68461",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 32,
-        "title": "夜に駆ける",
-        "artist": "YOASOBI",
-        "tj": "68381",
-        "genre": "댄스",
-        "year": null
-      },
-      {
-        "rank": 33,
-        "title": "拝啓, 少年よ('ベネッセ 進研ゼミ 高校講座' CM)",
-        "artist": "Hump Back",
-        "tj": "52756",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 34,
-        "title": "恋風邪にのせて('彼とオオカミちゃんには騙されない' OST)",
-        "artist": "Vaundy",
-        "tj": "52428",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 35,
-        "title": "白日(ドラマ'イノセンス 冤罪弁護士' OST)",
-        "artist": "King Gnu",
-        "tj": "68031",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 36,
-        "title": "恋(ドラマ'逃げるは恥だが役に立つ' OST)",
-        "artist": "星野源",
-        "tj": "27982",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 37,
-        "title": "ひとりごつ(アニメ 'ちいかわ' OST)",
-        "artist": "ハチワレ(CV:田中 誠人)",
-        "tj": "68989",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 38,
-        "title": "マリーゴールド",
-        "artist": "あいみょん",
-        "tj": "28927",
-        "genre": "발라드",
-        "year": null
-      },
-      {
-        "rank": 39,
-        "title": "Endless Rain",
-        "artist": "X-JAPAN",
-        "tj": "6773",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 40,
-        "title": "丸の内サディスティック",
-        "artist": "椎名林檎",
-        "tj": "25837",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 41,
-        "title": "僕が死のうと思ったのは",
-        "artist": "amazarashi",
-        "tj": "28688",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 42,
-        "title": "プロポーズ",
-        "artist": "なとり",
-        "tj": "52402",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 43,
-        "title": "青い珊瑚礁",
-        "artist": "松田聖子",
-        "tj": "27121",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 44,
-        "title": "僕のこと",
-        "artist": "Mrs. Green Apple",
-        "tj": "68248",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 45,
-        "title": "少女A",
-        "artist": "椎名もた(Feat.鏡音リン)",
-        "tj": "52498",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 46,
-        "title": "DAYBREAK FRONTLINE",
-        "artist": "Orangestar(Feat.IA)",
-        "tj": "90144",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 47,
-        "title": "貴方の恋人になりたい",
-        "artist": "チョーキューメイ",
-        "tj": "68815",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 48,
-        "title": "アイドル(推しの子 OP)",
-        "artist": "YOASOBI",
-        "tj": "68781",
-        "genre": "댄스",
-        "year": null
-      },
-      {
-        "rank": 49,
-        "title": "-ERROR",
+        "title": "​-ERROR",
         "artist": "niki(Feat.Lily)",
         "tj": "90165",
         "genre": "",
         "year": null
       },
       {
-        "rank": 50,
-        "title": "酔いどれ知らず",
-        "artist": "Kanaria(Feat.GUMI)",
-        "tj": "52465",
+        "rank": 19,
+        "title": "​ひとりごつ(アニメ 'ちいかわ' OST)​",
+        "artist": "ハチワレ(CV:田中 誠人)",
+        "tj": "68989",
         "genre": "",
         "year": null
       },
       {
-        "rank": 51,
-        "title": "私は最強(ウタ from ONE PIECE FILM RED)",
-        "artist": "Ado",
-        "tj": "52717",
+        "rank": 20,
+        "title": "​しわあわせ",
+        "artist": "​Vaundy",
+        "tj": "52412",
         "genre": "",
         "year": null
       },
       {
-        "rank": 52,
-        "title": "Unravel(東京喰種 OP)",
-        "artist": "TK From 凛として時雨",
+        "rank": 21,
+        "title": "Bunny Girl​",
+        "artist": "​AKASAKI",
+        "tj": "52693",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 22,
+        "title": "​レオ",
+        "artist": "​優里​",
+        "tj": "52773",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 23,
+        "title": "クリスマスソング(5→9~私に恋したお坊さん~ OST)​",
+        "artist": "back number​",
+        "tj": "27807",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 24,
+        "title": "シルエット(NARUTO-ナルト- 16th OP)​",
+        "artist": "​KANA-BOON​",
+        "tj": "28214",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 25,
+        "title": "​W / X / Y​",
+        "artist": "Tani Yuuki",
+        "tj": "52444",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 26,
+        "title": "​ルカルカ★ ナイトフィーバー",
+        "artist": "samfree(Feat.巡音ルカ)​",
+        "tj": "27031",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 27,
+        "title": "アスノヨゾラ哨戒班",
+        "artist": "​Orangestar(Feat.IA)",
+        "tj": "27984",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 28,
+        "title": "高嶺の花子さん",
+        "artist": "​back number​",
+        "tj": "27805",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 29,
+        "title": "青と夏(映画'青夏 きみに恋した30日' OST)​",
+        "artist": "Mrs. Green Apple​",
+        "tj": "68127",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 30,
+        "title": "​白日(ドラマ'イノセンス 冤罪弁護士' OST)​",
+        "artist": "​King Gnu",
+        "tj": "68031",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 31,
+        "title": "夜に駆ける​",
+        "artist": "YOASOBI",
+        "tj": "68381",
+        "genre": "댄스",
+        "year": null
+      },
+      {
+        "rank": 32,
+        "title": "​ライラック(アニメ '忘却バッテリー' OST)",
+        "artist": "Mrs. GREEN APPLE​",
+        "tj": "68461",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 33,
+        "title": "僕のこと​",
+        "artist": "​Mrs. Green Apple",
+        "tj": "68248",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 34,
+        "title": "モニタリング​",
+        "artist": "​DECO*27(Feat.初音ミク)",
+        "tj": "52468",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 35,
+        "title": "​恋(ドラマ'逃げるは恥だが役に立つ' OST)​",
+        "artist": "​星野源​",
+        "tj": "27982",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 36,
+        "title": "​恋風邪にのせて('彼とオオカミちゃんには騙されない' OST)",
+        "artist": "​Vaundy​",
+        "tj": "52428",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 37,
+        "title": "​丸の内サディスティック​",
+        "artist": "​椎名林檎​",
+        "tj": "25837",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 38,
+        "title": "僕が死のうと思ったのは",
+        "artist": "amazarashi​",
+        "tj": "28688",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 39,
+        "title": "​PPPP",
+        "artist": "TAK(Feat.初音ミク,重音テト)​",
+        "tj": "52516",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 40,
+        "title": "​マリーゴールド​",
+        "artist": "​あいみょん​",
+        "tj": "28927",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 41,
+        "title": "​プロポーズ​",
+        "artist": "​なとり​",
+        "tj": "52402",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 42,
+        "title": "​拝啓, 少年よ('ベネッセ 進研ゼミ 高校講座' CM)",
+        "artist": "Hump Back​",
+        "tj": "52756",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 43,
+        "title": "Henceforth​",
+        "artist": "​Orangestar(Feat.IA)​",
+        "tj": "52679",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 44,
+        "title": "東京テディベア",
+        "artist": "​Neru(Feat.鏡音リン)",
+        "tj": "27324",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 45,
+        "title": "Unravel(東京喰種 OP)​",
+        "artist": "​TK From 凛として時雨",
         "tj": "28153",
         "genre": "",
         "year": null
       },
       {
+        "rank": 46,
+        "title": "Endless Rain",
+        "artist": "X-JAPAN​",
+        "tj": "6773",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 47,
+        "title": "​アイドル(推しの子 OP)​",
+        "artist": "​YOASOBI",
+        "tj": "68781",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 48,
+        "title": "貴方の恋人になりたい",
+        "artist": "​チョーキューメイ​",
+        "tj": "68815",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 49,
+        "title": "ロストワンの号哭",
+        "artist": "​鏡音リン​",
+        "tj": "27670",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 50,
+        "title": "​私は最強(ウタ from ONE PIECE FILM RED)​",
+        "artist": "​Ado​",
+        "tj": "52717",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 51,
+        "title": "なんもねえ(TVアニメ 'ヤニねこ' OP)​",
+        "artist": "忘れらんねえよ",
+        "tj": "90191",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 52,
+        "title": "神っぽいな​",
+        "artist": "​ピノキオピー(Feat.初音ミク)",
+        "tj": "52678",
+        "genre": "",
+        "year": null
+      },
+      {
         "rank": 53,
-        "title": "かくれんぼ",
-        "artist": "ALIA",
-        "tj": "52690",
+        "title": "酔いどれ知らず",
+        "artist": "​Kanaria(Feat.GUMI)​",
+        "tj": "52465",
         "genre": "",
         "year": null
       },
       {
         "rank": 54,
-        "title": "NIGHT DANCER",
-        "artist": "imase",
-        "tj": "68740",
+        "title": "うっせぇわ​",
+        "artist": "​Ado",
+        "tj": "68458",
         "genre": "",
         "year": null
       },
       {
         "rank": 55,
-        "title": "115万キロのフィルム",
-        "artist": "Official髭男dism",
-        "tj": "52994",
-        "genre": "발라드",
-        "year": null
-      },
-      {
-        "rank": 56,
-        "title": "なんでもないや(Movie ver.)(映画'君の名は。' OST)",
-        "artist": "RADWIMPS",
-        "tj": "27965",
-        "genre": "락/밴드",
-        "year": null
-      },
-      {
-        "rank": 57,
-        "title": "花束",
+        "title": "​花束​",
         "artist": "back number",
         "tj": "68719",
         "genre": "",
         "year": null
       },
       {
-        "rank": 58,
-        "title": "好きだから。",
-        "artist": "『ユイカ』",
+        "rank": 56,
+        "title": "少女A​",
+        "artist": "​椎名もた(Feat.鏡音リン)",
+        "tj": "52498",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 57,
+        "title": "​好きだから。",
+        "artist": "​『ユイカ』​",
         "tj": "68523",
         "genre": "",
         "year": null
       },
       {
+        "rank": 58,
+        "title": "DAYBREAK FRONTLINE",
+        "artist": "​Orangestar(Feat.IA)",
+        "tj": "90144",
+        "genre": "",
+        "year": null
+      },
+      {
         "rank": 59,
-        "title": "ただ君に晴れ",
-        "artist": "ヨルシカ",
-        "tj": "68061",
+        "title": "​なんでもないや(Movie ver.)(映画'君の名は。' OST)​",
+        "artist": "RADWIMPS​",
+        "tj": "27965",
         "genre": "",
         "year": null
       },
       {
         "rank": 60,
-        "title": "インフェルノ(炎炎ノ消防隊 OP)",
-        "artist": "Mrs. Green Apple",
-        "tj": "68095",
+        "title": "115万キロのフィルム​",
+        "artist": "​Official髭男dism​",
+        "tj": "52994",
         "genre": "",
         "year": null
       },
       {
         "rank": 61,
-        "title": "うたたね",
-        "artist": "Leina",
-        "tj": "68961",
+        "title": "NIGHT DANCER",
+        "artist": "​imase​",
+        "tj": "68740",
         "genre": "",
         "year": null
       },
       {
         "rank": 62,
-        "title": "愛を伝えたいだとか",
-        "artist": "あいみょん",
-        "tj": "28907",
-        "genre": "발라드",
+        "title": "​ただ君に晴れ​",
+        "artist": "​ヨルシカ",
+        "tj": "68061",
+        "genre": "",
         "year": null
       },
       {
         "rank": 63,
-        "title": "クリスマスソング(5→9~私に恋したお坊さん~ OST)",
-        "artist": "back number",
-        "tj": "27807",
+        "title": "​うたたね​",
+        "artist": "​Leina",
+        "tj": "68961",
         "genre": "",
         "year": null
       },
       {
         "rank": 64,
-        "title": "うっせぇわ",
-        "artist": "Ado",
-        "tj": "68458",
+        "title": "​青い珊瑚礁",
+        "artist": "松田聖子​",
+        "tj": "27121",
         "genre": "",
         "year": null
       },
       {
         "rank": 65,
-        "title": "ロストワンの号哭",
-        "artist": "鏡音リン",
-        "tj": "27670",
+        "title": "インフェルノ(炎炎ノ消防隊 OP)",
+        "artist": "​Mrs. Green Apple​",
+        "tj": "68095",
         "genre": "",
         "year": null
       },
       {
         "rank": 66,
-        "title": "Execution Clap",
-        "artist": "TRAP CHICK(Feat.重音テト)",
-        "tj": "52691",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 67,
-        "title": "God knows...(涼宮ハルヒの憂鬱 OST)",
-        "artist": "涼宮ハルヒ(平野綾)",
-        "tj": "26235",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 68,
-        "title": "I love you",
-        "artist": "尾崎豊",
-        "tj": "25049",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 69,
-        "title": "逆夢(映画'呪術廻戦 0' ED)",
+        "title": "逆夢(映画'呪術廻戦 0' ED)​",
         "artist": "King Gnu",
         "tj": "68561",
         "genre": "",
         "year": null
       },
       {
+        "rank": 67,
+        "title": "​愛を伝えたいだとか",
+        "artist": "​あいみょん",
+        "tj": "28907",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 68,
+        "title": "​Cry Baby(東京リベンジャーズ OP)​",
+        "artist": "​Official髭男dism​",
+        "tj": "68407",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 69,
+        "title": "​シュガーソングと ビターステップ(血界戦線 ED)",
+        "artist": "​Unison Square Garden",
+        "tj": "27737",
+        "genre": "",
+        "year": null
+      },
+      {
         "rank": 70,
-        "title": "シャルル",
-        "artist": "バルーン(Feat.Flower)",
-        "tj": "28700",
+        "title": "​God knows...(涼宮ハルヒの憂鬱 OST)",
+        "artist": "涼宮ハルヒ(平野綾)",
+        "tj": "26235",
         "genre": "",
         "year": null
       },
       {
         "rank": 71,
-        "title": "ひゅるりらぱっぱ - HYURURIRAPAPPA",
-        "artist": "tuki.",
-        "tj": "52699",
-        "genre": "발라드",
+        "title": "I love you ​",
+        "artist": "​尾崎豊​",
+        "tj": "25049",
+        "genre": "",
         "year": null
       },
       {
         "rank": 72,
-        "title": "LADY(コカコーラ 'ジョージア' CM)",
-        "artist": "米津玄師",
-        "tj": "68495",
-        "genre": "발라드",
+        "title": "ハッピーエンド(映画'ぼくは明日、昨日のきみとデートする' OST)",
+        "artist": "​back number​",
+        "tj": "28675",
+        "genre": "",
         "year": null
       },
       {
         "rank": 73,
-        "title": "ケセラセラ(ドラマ '日曜の夜ぐらいは…' OST)",
-        "artist": "Mrs. GREEN APPLE",
+        "title": "ケセラセラ(ドラマ '日曜の夜ぐらいは…' OST)​",
+        "artist": "​Mrs. GREEN APPLE​",
         "tj": "52844",
         "genre": "",
         "year": null
       },
       {
         "rank": 74,
-        "title": "天ノ弱",
-        "artist": "164(Feat.GUMI)",
+        "title": "​天ノ弱",
+        "artist": "​164(Feat.GUMI)",
         "tj": "28397",
         "genre": "",
         "year": null
       },
       {
         "rank": 75,
-        "title": "レイン(鋼の錬金術師 FULLMETAL ALCHEMIST OP)",
-        "artist": "シド",
-        "tj": "27062",
+        "title": "​LADY(コカコーラ 'ジョージア' CM)​",
+        "artist": "米津玄師​",
+        "tj": "68495",
         "genre": "",
         "year": null
       },
       {
         "rank": 76,
-        "title": "Cry Baby(東京リベンジャーズ OP)",
-        "artist": "Official髭男dism",
-        "tj": "68407",
-        "genre": "발라드",
+        "title": "​死神​",
+        "artist": "米津玄師​",
+        "tj": "52430",
+        "genre": "",
         "year": null
       },
       {
         "rank": 77,
-        "title": "テレキャスター ビーボーイ",
-        "artist": "すりぃ",
-        "tj": "52671",
+        "title": "​シャルル​",
+        "artist": "バルーン(Feat.Flower)​",
+        "tj": "28700",
         "genre": "",
         "year": null
       },
       {
         "rank": 78,
-        "title": "悪魔の子(進撃の巨人 ED)",
-        "artist": "ヒグチアイ",
-        "tj": "68571",
+        "title": "​レイン(鋼の錬金術師 FULLMETAL ALCHEMIST OP)",
+        "artist": "​シド",
+        "tj": "27062",
         "genre": "",
         "year": null
       },
       {
         "rank": 79,
-        "title": "ハッピーエンド(映画'ぼくは明日、昨日のきみとデートする' OST)",
-        "artist": "back number",
-        "tj": "28675",
+        "title": "​悪魔の子(進撃の巨人 ED)​",
+        "artist": "​ヒグチアイ",
+        "tj": "68571",
         "genre": "",
         "year": null
       },
       {
         "rank": 80,
-        "title": "前前前世(Movie ver.)(映画'君の名は。' OST)",
-        "artist": "RADWIMPS",
-        "tj": "27944",
-        "genre": "락/밴드",
-        "year": null
-      },
-      {
-        "rank": 81,
-        "title": "死神",
-        "artist": "米津玄師",
-        "tj": "52430",
-        "genre": "발라드",
-        "year": null
-      },
-      {
-        "rank": 82,
-        "title": "シュガーソングと ビターステップ(血界戦線 ED)",
-        "artist": "Unison Square Garden",
-        "tj": "27737",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 83,
-        "title": "Mela!",
-        "artist": "緑黄色社会",
+        "title": "Mela!​",
+        "artist": "緑黄色社会​",
         "tj": "68562",
         "genre": "",
         "year": null
       },
       {
-        "rank": 84,
-        "title": "恋愛裁判",
-        "artist": "40mP(Feat.初音ミク)",
+        "rank": 81,
+        "title": "前前前世(Movie ver.)(映画'君の名は。' OST)​",
+        "artist": "​RADWIMPS​",
+        "tj": "27944",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 82,
+        "title": "​ひゅるりらぱっぱ - HYURURIRAPAPPA​",
+        "artist": "tuki.",
+        "tj": "52699",
+        "genre": "발라드",
+        "year": null
+      },
+      {
+        "rank": 83,
+        "title": "恋愛裁判​",
+        "artist": "​40mP(Feat.初音ミク)​",
         "tj": "28424",
         "genre": "",
         "year": null
       },
       {
+        "rank": 84,
+        "title": "Bling-Bang-Bang-Born(アニメ 'マッシュル-MASHLE- 神覚者候補選抜試験編' OP)",
+        "artist": "​Creepy Nuts​",
+        "tj": "68950",
+        "genre": "",
+        "year": null
+      },
+      {
         "rank": 85,
-        "title": "ロキ",
+        "title": "ダンスホール(めざましテレビ OST)",
+        "artist": "​Mrs. GREEN APPLE​",
+        "tj": "68620",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 86,
+        "title": "かくれんぼ",
+        "artist": "​ALIA​",
+        "tj": "52690",
+        "genre": "",
+        "year": null
+      },
+      {
+        "rank": 87,
+        "title": "ロキ​",
         "artist": "みきとP(Feat.鏡音リン)",
         "tj": "28961",
         "genre": "",
         "year": null
       },
       {
-        "rank": 86,
-        "title": "HOT LIMIT",
-        "artist": "T.M.Revolution",
-        "tj": "6816",
-        "genre": "",
-        "year": null
-      },
-      {
-        "rank": 87,
-        "title": "心做し",
-        "artist": "蝶々P(Feat.GUMI)",
-        "tj": "27906",
-        "genre": "",
-        "year": null
-      },
-      {
         "rank": 88,
-        "title": "Bling-Bang-Bang-Born(アニメ 'マッシュル-MASHLE- 神覚者候補選抜試験編' OP)",
-        "artist": "Creepy Nuts",
-        "tj": "68950",
+        "title": "飛ぶ時(TVアニメ '黄泉のツガイ' OP)​",
+        "artist": "Vaundy​",
+        "tj": "90147",
         "genre": "",
         "year": null
       },
       {
         "rank": 89,
-        "title": "東京フラッシュ",
-        "artist": "Vaundy",
-        "tj": "52407",
+        "title": "​LOSER​",
+        "artist": "​米津玄師",
+        "tj": "28686",
         "genre": "",
         "year": null
       },
       {
         "rank": 90,
-        "title": "ダンスホール(めざましテレビ OST)",
-        "artist": "Mrs. GREEN APPLE",
-        "tj": "68620",
+        "title": "​不可幸力(Spotify Premium TV CM)",
+        "artist": "Vaundy",
+        "tj": "52455",
         "genre": "",
         "year": null
       },
       {
         "rank": 91,
-        "title": "Ray",
-        "artist": "BUMP OF CHICKEN(Feat.初音ミク)",
-        "tj": "28109",
-        "genre": "락/밴드",
+        "title": "​心做し​",
+        "artist": "​蝶々P(Feat.GUMI)",
+        "tj": "27906",
+        "genre": "",
         "year": null
       },
       {
         "rank": 92,
-        "title": "オレンジ(映画 '劇場版ハイキュー!! ゴミ捨て場の決戦' OST)",
-        "artist": "SPYAIR",
+        "title": "オレンジ(映画 '劇場版ハイキュー!! ゴミ捨て場の決戦' OST)​",
+        "artist": "​SPYAIR​",
         "tj": "68999",
         "genre": "",
         "year": null
       },
       {
         "rank": 93,
-        "title": "サクラミツツキ(銀魂 OP)",
-        "artist": "SPYAIR",
-        "tj": "27425",
+        "title": "ア・プリオリ​",
+        "artist": "Mrs. GREEN APPLE",
+        "tj": "52856",
         "genre": "",
         "year": null
       },
       {
         "rank": 94,
-        "title": "カーテンコール(アニメ '僕のヒーローアカデミア' 7期 OP)",
-        "artist": "優里",
-        "tj": "52724",
-        "genre": "발라드",
+        "title": "​テレキャスター ビーボーイ​",
+        "artist": "​すりぃ",
+        "tj": "52671",
+        "genre": "",
         "year": null
       },
       {
         "rank": 95,
-        "title": "いますぐ輪廻",
-        "artist": "なきそ(Feat.初音ミク)",
-        "tj": "52668",
+        "title": "Execution Clap​",
+        "artist": "TRAP CHICK(Feat.重音テト)",
+        "tj": "52691",
         "genre": "",
         "year": null
       },
       {
         "rank": 96,
-        "title": "悪ノ召使",
-        "artist": "鏡音レン",
-        "tj": "26944",
+        "title": "ピースサイン(僕のヒーローアカデミア OP)",
+        "artist": "​米津玄師​",
+        "tj": "28720",
         "genre": "",
         "year": null
       },
       {
         "rank": 97,
-        "title": "ピースサイン(僕のヒーローアカデミア OP)",
-        "artist": "米津玄師",
-        "tj": "28720",
-        "genre": "발라드",
+        "title": "愛して愛して愛して",
+        "artist": "きくお(Feat.初音ミク)​",
+        "tj": "90218",
+        "genre": "",
         "year": null
       },
       {
         "rank": 98,
-        "title": "KING",
-        "artist": "Kanaria(Feat.GUMI)",
-        "tj": "52470",
+        "title": "​サクラミツツキ(銀魂 OP)​",
+        "artist": "SPYAIR​",
+        "tj": "27425",
         "genre": "",
         "year": null
       },
       {
         "rank": 99,
-        "title": "紅蓮華(鬼滅の刃 OP)",
-        "artist": "LISA",
-        "tj": "68047",
-        "genre": "락/밴드",
+        "title": "Overdose​",
+        "artist": "​なとり",
+        "tj": "68698",
+        "genre": "",
         "year": null
       },
       {
         "rank": 100,
-        "title": "不可幸力(Spotify Premium TV CM)",
-        "artist": "Vaundy",
-        "tj": "52455",
+        "title": "​悪ノ召使 ​",
+        "artist": "鏡音レン",
+        "tj": "26944",
         "genre": "",
         "year": null
       }
